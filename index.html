@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My Productivity Dashboard</h1>
+      <button id="theme-toggle">🌙</button>
+    </header>
+
+    <main>
+      <section id="todo-section">
+        <h2>📝 To-Do List</h2>
+        <input type="text" id="todo-input" placeholder="Add new task..." />
+        <button id="add-task">Add</button>
+        <ul id="todo-list"></ul>
+      </section>
+
+      <section id="notes-section">
+        <h2>📒 Notes</h2>
+        <textarea
+          id="note-input"
+          placeholder="Write your thoughts..."
+        ></textarea>
+        <button id="save-note">Save Note</button>
+        <div id="saved-notes"></div>
+      </section>
+
+      <section id="pomodoro-section">
+        <h2>⏳ Pomodoro Timer</h2>
+        <div id="timer-display">25:00</div>
+        <button id="start-timer">Start</button>
+        <button id="reset-timer">Reset</button>
+      </section>
+
+      <section id="goal-section">
+        <h2>🎯 Daily Goals</h2>
+        <input type="text" id="goal-input" placeholder="Enter your goal..." />
+        <button id="add-goal">Add Goal</button>
+        <ul id="goal-list"></ul>
+      </section>
+
+      <section id="quote-section">
+        <h2>💬 Quote of the Day</h2>
+        <p id="quote"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
